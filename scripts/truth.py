@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-truth.py — 事实真源表管理（agent-memory-guard 的地基）
+truth.py — 事实真源表管理（polaris-memory-guard 的地基）
 
 真源表是一个 TSV 文件，每行一条原子事实：
   topic \t claim \t source \t authority \t verified \t status \t note

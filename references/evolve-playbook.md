@@ -16,11 +16,11 @@
 
 ## 命令速查
 
-脚本：`~/.workbuddy/skills/agent-memory-guard/scripts/evolve.py`
+脚本：`~/.workbuddy/skills/polaris-memory-guard/scripts/evolve.py`
 数据：`.workguard/evolve/`（治理元数据，不入成果库索引）
 
 ```bash
-PY=~/.workbuddy/skills/agent-memory-guard/scripts/evolve.py
+PY=~/.workbuddy/skills/polaris-memory-guard/scripts/evolve.py
 
 # 初始化（首次；重复跑只补快照，不覆盖数据）
 python "$PY" init

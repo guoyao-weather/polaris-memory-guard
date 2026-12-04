@@ -1,14 +1,14 @@
 ---
-name: agent-memory-guard
+name: polaris-memory-guard
 description: "写入前门禁与日常工作闭环。当要生成或改写任何成果文件（报告/手册/清单/索引/台账）、引用规范版本或事实性数据、接手新任务、收工、或发现新文件推翻旧结论时使用。写入前查事实真源表做 CRUD 判定，拦截 D 级来源与冲突，不静默覆盖；自动捕获日常讲的习惯与规则，提炼并体检技能冗余；配 WIP≤3 看板与 AAR 复盘。触发词：写报告、改手册、更新台账、规范版本、冲突、矛盾、开工、收工、记忆、习惯、技能体检、冗余。"
-display_name: Agent Memory Guard
+display_name: Polaris / 北辰
 version: 1.0.0
 license: MIT
 metadata:
   tags: [write-gate, conflict-detection, single-source-of-truth, memory, evolution, kanban, AAR]
 ---
 
-# Agent Memory Guard
+# Polaris / 北辰
 
 **Stop AI from silently overwriting your old conclusions. Capture your habits automatically. Audit your skills.**
 
@@ -83,7 +83,7 @@ python scripts/evolve.py status
 ## 文件结构
 
 ```
-agent-memory-guard/
+polaris-memory-guard/
 ├── SKILL.md
 ├── scripts/
 │   ├── gate.py       写入前门禁（check/arm/verify/card）

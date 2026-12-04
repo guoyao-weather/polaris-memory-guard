@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-gate.py — 写入前门禁（agent-memory-guard 核心）
+gate.py — 写入前门禁（polaris-memory-guard 核心）
 
 把"生成/改写文件"变成受控变更事务：先读再写，CRUD 判定，不静默覆盖。
 

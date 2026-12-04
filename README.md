@@ -1,8 +1,8 @@
-# Agent Memory Guard
+# Polaris / 北辰
 
 > Stop AI from silently overwriting your old conclusions. Capture your habits automatically. Audit your skills.
 
-**让 AI 生成文件时不再悄悄推翻旧结论；日常讲一句习惯就自动记下；技能库定期体检冗余。**
+**北辰（Polaris）：让 AI 生成文件时不再悄悄推翻旧结论；日常讲一句习惯就自动记下；技能库定期体检冗余。**
 
 一个跨 Agent 的技能包（SKILL.md + Python 脚本），把"AI 写文件"从自由动作变成受控变更事务。标准库实现，Windows / macOS / Linux 通用。
 
@@ -29,12 +29,12 @@
 
 ```bash
 # 方式一：git clone
-git clone https://github.com/guoyao-weather/agent-memory-guard.git
-cp -r agent-memory-guard ~/.workbuddy/skills/        # WorkBuddy
-# 或 cp -r agent-memory-guard ~/.claude/skills/      # Claude Code
+git clone https://github.com/guoyao-weather/polaris-memory-guard.git
+cp -r polaris-memory-guard ~/.workbuddy/skills/        # WorkBuddy
+# 或 cp -r polaris-memory-guard ~/.claude/skills/      # Claude Code
 
 # 方式二：npx（若已发布到 skills.sh）
-npx skills add guoyao-weather/agent-memory-guard
+npx skills add guoyao-weather/polaris-memory-guard
 ```
 
 无第三方依赖，Python 3.8+ 即可：

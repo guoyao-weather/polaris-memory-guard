@@ -34,7 +34,7 @@ PERSONAL_DEFAULT = os.path.join(
     "user-9c7f4c6b-1b75-41fa-8b08-06f71e83c601-personal",
 )
 
-# 来源可信度（与 agent-memory-guard 同口径）
+# 来源可信度（与 polaris-memory-guard 同口径）
 AUTH_OK = {"用户", "用户本人", "本人", "A"}
 AUTH_FILE = {"文件", "成果库", "公司库", "B"}
 AUTH_BAN = {"AI", "AI检索", "内容农场", "D", "网络", "搜索"}
@@ -354,9 +354,9 @@ def decide_target(item, skills_dir):
             return "skill:" + best, "P0", "程序性细节，沉淀到该技能 references/evolve-log.md"
         # 无匹配技能时不绑定特定技能（否则换一套技能库就失效）；
         # 落回治理技能自身，它的 references 目录一定存在。
-        return "skill:agent-memory-guard", "P0", "程序性细节，暂存治理技能参考文件"
+        return "skill:polaris-memory-guard", "P0", "程序性细节，暂存治理技能参考文件"
     if kind == "fact":
-        return "truth", "P1", "事实性内容，交 agent-memory-guard/truth.py 登记（先核权威）"
+        return "truth", "P1", "事实性内容，交 polaris-memory-guard/truth.py 登记（先核权威）"
     if kind == "correction":
         return "soul", "P1", "纠正史/错误教训，人工裁决是否升铁律"
     if kind == "preference":
@@ -531,7 +531,7 @@ def cmd_audit(args):
     lines.append("## 待决（人工裁决）")
     lines.append("")
     lines.append("- 以上均为候选，自动侧不执行合并/归档/删除。")
-    lines.append("- 人工裁决后，改技能前按 agent-memory-guard「技能调整关联性铁律」四维排查引用。")
+    lines.append("- 人工裁决后，改技能前按 polaris-memory-guard「技能调整关联性铁律」四维排查引用。")
     lines.append("")
 
     out = os.path.join(p["reports"], "audit-%s.md" % today())
@@ -572,7 +572,7 @@ def cmd_apply(args):
         fp = os.path.join(ref_dir, "evolve-log.md")
         existed = os.path.exists(fp)
         if not existed:
-            atomic_write(fp, "# 日常进化沉淀日志\n\n> 由 agent-memory-guard/evolve.py 自动追加；核心 SKILL.md 不受影响。\n\n")
+            atomic_write(fp, "# 日常进化沉淀日志\n\n> 由 polaris-memory-guard/evolve.py 自动追加；核心 SKILL.md 不受影响。\n\n")
         bak = backup(fp)
         with open(fp, "r", encoding="utf-8") as f:
             old = f.read()
