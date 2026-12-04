@@ -1,0 +1,5 @@
+[
+  {"text": "改文件前先备份，再跑门禁", "kind": "procedure", "speaker": "用户", "source": "示例会话", "note": "P0 程序性细节示例"},
+  {"text": "改任何规矩前先问过用户", "kind": "rule", "speaker": "用户", "source": "示例会话", "note": "P1 规矩示例"},
+  {"text": "网上说的新版本，未经官网核实", "kind": "fact", "speaker": "AI检索", "source": "网络", "note": "D 级来源，演示拒收"}
+]

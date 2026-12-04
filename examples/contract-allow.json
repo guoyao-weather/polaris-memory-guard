@@ -1,0 +1,11 @@
+{
+  "task": "更新手册数值（ALLOW 示例）",
+  "allowed_paths": ["./docs/manual.md"],
+  "forbidden_paths": ["./docs/index.html"],
+  "non_goals": ["不改规范年号"],
+  "claims": [
+    {"topic": "插筋偏差", "claim": "5mm", "source": "示例规范表4.2.9", "authority": "A"}
+  ],
+  "must_contain": ["5mm"],
+  "must_not_contain": ["10mm"]
+}
